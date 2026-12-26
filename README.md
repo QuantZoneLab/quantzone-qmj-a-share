@@ -18,6 +18,8 @@ python 02_build_qmj.py --demo
 
 ## 完整复现
 
+先在 [QuantZone 官网](https://quantzonetech.com) 注册，按[接入文档](https://quantzonetech.com/docs)获取凭证，确认可读取 G6、G7、G8 财务包、免费行情字段（复权收盘价、成交额、停牌标记等）及撮合数据，下载流量实测见下文「复现摘要」。
+
 使用 Python 3.11、中文字体（如 Noto Sans CJK）和 QuantZone 正式站。需能读取下表中的三组 PIT 数据、行情和撮合数据。首次运行会使用或准备 SDK 本地撮合数据。请将 `.env.example` 复制为 `.env`，在本地填入凭证，勿分享该文件。也可以用环境变量 `QMJ_ENV` 指向已有配置。
 
 ```bash
